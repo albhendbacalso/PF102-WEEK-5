@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    width: 400px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+#addBtn {
+    background: #4CAF50;
+    color: white;
+}
+
+#refreshBtn {
+    background: #2196F3;
+    color: white;
+    width: 100%;
+}
+
+.loading {
+    opacity: 0.6;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f4f4f4;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 5px 0;
+}
+
+.task.expired {
+    background: #ffcccc;
+}
+
+.timer {
+    font-weight: bold;
+}
+
+.notification {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    color: white;
+}
+
+.success { background: green; }
+.error { background: red; }
+.warning { background: orange; }
+
+.fade-out {
+    opacity: 0;
+    transition: 0.3s;
+}
+
+#notifications {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
